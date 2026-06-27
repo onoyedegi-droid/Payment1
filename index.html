@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="logo">
+            <img src="Vuexy.jpg" alt="Vuexy logo">
+            <span>Vuexy</span>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Features</a>
+                <a href="#">Team</a>
+                <a href="#">FAQ</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Pages</a>
+            </nav>
+        </div>
+
+        
+        <div class="nav-actions">
+           <img src="Sunshine.jpg" alt="Sunshine logo">
+           
+           <div class="shop_btn">
+            <button>Purchase Now</button>
+            <span class="material-symbols-outlined carticon">shopping_cart</span>
+            </div>
+           </div>
+
+    </header>
+
+    <!-- Checkout Container -->
+    <div class="container">
+
+        <!-- Left Side -->
+        <div class="checkout-section">
+            <h2>Checkout</h2>
+            <p class="subtitle">
+                All plans include 40+ advanced tools and features to boost your product.
+                Choose the best plan to fit your needs.
+            </p>
+
+            <div class="payment-methods">
+                <div class="method active">
+                    <input type="radio" checked>
+                    <img src="Visa.png" alt="Visa">
+                    <span>Credit Card</span>
+                </div>
+    
+                <div class="method">
+                    <input type="radio">
+                    <img src="Paypal.png" alt="Paypal">
+                    <span>PayPal</span>
+                </div>
+            </div>
+    
+
+            <h3>Billing Details</h3>
+
+            <form>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" value="andy">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" value="*********">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Billing Country</label>
+                        <select>
+                            <option>USA</option>
+                            <option>Canada</option>
+                            <option>UK</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Billing Zip/Postal Code</label>
+                        <input type="text" value="129211">
+                    </div>
+                </div>
+
+                <h3>Credit Card Info</h3>
+
+                <div class="input-group full">
+                    <label>Card Number</label>
+                    <input type="text" placeholder="8787 2345 3458">
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Card Holder</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Exp. Date</label>
+                        <input type="text" placeholder="MM/YY">
+                    </div>
+
+                    <div class="input-group">
+                        <label>CVV</label>
+                        <input type="text">
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <!-- Right Side -->
+        <div class="summary-section">
+            <h2>Order Summary</h2>
+            <p class="summary-text">
+                It can help you manage and service orders before,
+                during, and after fulfillment.
+            </p>
+
+            <div class="plan-box">
+                <p>A simple start for everyone</p>
+                <h1>$59.99<span>/month</span></h1>
+                <button class="plan-btn">Change Plan</button>
+            </div>
+
+            <div class="price-details">
+                <div>
+                    <span>Subscription</span>
+                    <span>$85.99</span>
+                </div>
+
+                <div>
+                    <span>Tax</span>
+                    <span>$4.99</span>
+                </div>
+
+                <div class="total">
+                    <span>Total</span>
+                    <span>$90.98</span>
+                </div>
+            </div>
+
+            <button class="payment-btn">
+                Proceed With Payment →
+            </button>
+
+            <p class="terms">
+                By continuing, you accept our Terms of Services and
+                Privacy Policy. Please note that payments are non-refundable.
+            </p>
+        </div>
+
+    </div>
+</body>
+</html>
